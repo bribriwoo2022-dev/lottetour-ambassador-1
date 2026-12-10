@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>롯데관광 크루즈 앰배서더 1기 — 자료·영상 조사</title>
+<meta name="description" content="롯데관광 크루즈 SNS 앰버서더 1기 프로그램 개요·미션 구조·혜택·참여 크리에이터와 실제 영상, 마케팅 장치, 2기 비교 정리 (2026.12.10 기준)">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#FFFFFF;
+    --group:#F5F7FA;
+    --line:#E5E5EA;
+    --line-soft:#EFEFF4;
+    --ink:#1C1C1E;
+    --muted:#6E6E73;
+    --blue:#007AFF;
+    --blue-deep:#0060DF;
+    --blue-soft:#EBF4FF;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Pretendard Variable",Pretendard,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:16.5px;
+    line-height:1.72;
+    letter-spacing:-0.011em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--blue);text-decoration:none}
+  a:hover{color:var(--blue-deep);text-decoration:underline;text-underline-offset:3px}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px 100px}
+
+  /* ---------- nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:30;
+    background:rgba(255,255,255,.86);
+    -webkit-backdrop-filter:saturate(180%) blur(20px);
+    backdrop-filter:saturate(180%) blur(20px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-in{max-width:980px;margin:0 auto;padding:11px 22px;display:flex;align-items:center;gap:9px}
+  .nav-dot{width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none}
+  .nav-t{font-size:14px;font-weight:600;letter-spacing:-0.02em}
+  .nav-t span{color:var(--muted);font-weight:500}
+
+  /* ---------- hero ---------- */
+  header.hero{padding:56px 0 0}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
+  h1{
+    font-size:clamp(30px,5.2vw,41px);
+    line-height:1.26;
+    letter-spacing:-0.035em;
+    font-weight:700;
+    margin:16px 0 14px;
+  }
+  .sub{font-size:16.5px;color:var(--muted);line-height:1.65;margin:0;max-width:60ch;letter-spacing:-0.02em}
+  .meta{margin:22px 0 0;font-size:13.5px;color:var(--muted);line-height:1.6}
+  .meta b{color:var(--ink);font-weight:600}
+
+  /* ---------- stats ---------- */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line);border-radius:var(--radius);
+    margin:30px 0 0;overflow:hidden;
+  }
+  .stat{padding:20px 18px;background:var(--group)}
+  .stat b{display:block;font-size:24px;font-weight:700;letter-spacing:-0.035em;color:var(--blue);line-height:1.2;margin-bottom:5px}
+  .stat span{display:block;font-size:12.5px;color:var(--muted);line-height:1.5;letter-spacing:-0.01em}
+
+  /* ---------- section ---------- */
+  section{margin-top:54px}
+  .sec-head{display:flex;align-items:baseline;gap:11px;margin-bottom:10px}
+  .sec-num{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.08em;font-variant-numeric:tabular-nums}
+  h2{
+    font-size:clamp(20px,3.1vw,25px);
+    font-weight:700;letter-spacing:-0.032em;line-height:1.38;margin:0;
+  }
+  .lead{color:var(--muted);font-size:15.5px;line-height:1.7;margin:0 0 20px;max-width:72ch}
+  h3{font-size:16.5px;font-weight:700;letter-spacing:-0.025em;margin:30px 0 10px}
+  p{margin:0 0 14px}
+  .note{font-size:13.5px;color:var(--muted);line-height:1.65;margin:12px 0 0}
+
+  /* ---------- grouped list ---------- */
+  .group{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .group + .group{margin-top:12px}
+  .row{padding:16px 18px;border-bottom:1px solid var(--line-soft)}
+  .row:last-child{border-bottom:0}
+  .row .lab{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--blue);display:block;margin-bottom:5px}
+  .row h4{margin:0 0 4px;font-size:16.5px;font-weight:700;letter-spacing:-0.024em;line-height:1.45}
+  .row .sub2{font-size:13px;color:var(--muted);margin:0 0 7px;line-height:1.6}
+  .row p{font-size:14.5px;color:#3A3A3C;margin:0;line-height:1.68;letter-spacing:-0.01em}
+  .row p + p{margin-top:8px}
+
+  /* tappable rows */
+  a.row-a{display:flex;align-items:center;gap:14px;justify-content:space-between;text-decoration:none;color:inherit;padding:16px 18px;border-bottom:1px solid var(--line-soft)}
+  a.row-a:last-child{border-bottom:0}
+  a.row-a:hover{background:#FAFAFC;text-decoration:none}
+  a.row-a .txt{min-width:0}
+  a.row-a .who{display:block;font-size:12.5px;font-weight:600;color:var(--blue);letter-spacing:0;margin-bottom:3px}
+  a.row-a .ti{display:block;font-size:15.5px;font-weight:600;letter-spacing:-0.024em;line-height:1.5;color:var(--ink)}
+  a.row-a .mt{display:block;font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.55}
+  .chev{flex:none;color:var(--blue);font-size:22px;font-weight:400;line-height:1;opacity:.75}
+
+  /* ---------- timeline ---------- */
+  .tl{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+  .tl li{display:flex;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line-soft)}
+  .tl li:last-child{border-bottom:0}
+  .tl .d{flex:0 0 116px;font-size:12.5px;font-weight:700;color:var(--blue);padding-top:3px;letter-spacing:0;line-height:1.5}
+  .tl .t{font-size:14.5px;line-height:1.62;color:var(--ink)}
+
+  /* ---------- tables ---------- */
+  .tbl{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+  .tbl .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  th,td{padding:13px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-soft);line-height:1.62}
+  thead th{background:var(--group);font-size:12px;letter-spacing:.02em;color:var(--muted);font-weight:600;white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  td.k{font-weight:600;white-space:nowrap}
+  td a{overflow-wrap:break-word;word-break:keep-all}
+  .small{font-size:12.5px;color:var(--muted);line-height:1.55;font-weight:400}
+  .tbl.wide table{min-width:620px}
+  .hint{display:none;font-size:12px;color:var(--muted);margin:9px 2px 0}
+
+  /* ---------- callout / quote ---------- */
+  .callout{background:var(--group);border-radius:var(--radius);padding:18px 20px;margin:18px 0 0;font-size:15px;line-height:1.72;color:#3A3A3C}
+  .callout strong{color:var(--ink)}
+  .callout .k-lab{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--blue);margin-bottom:8px}
+  .callout ul.clean{margin:0}
+  .quote{background:var(--blue-soft);border-radius:var(--radius);padding:20px 22px;margin:16px 0 18px;font-size:15.5px;line-height:1.75;color:#0A3A70;letter-spacing:-0.015em}
+  .quote .src{display:block;margin-top:10px;font-size:13px;color:#3C6DA5;font-weight:600}
+
+  /* ---------- lists ---------- */
+  ul.clean{margin:0 0 14px;padding:0;list-style:none}
+  ul.clean li{position:relative;padding-left:17px;margin-bottom:9px;font-size:15px;color:#3A3A3C;line-height:1.7;letter-spacing:-0.012em}
+  ul.clean li:last-child{margin-bottom:0}
+  ul.clean li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--blue);opacity:.65}
+  ul.clean li strong{color:var(--ink)}
+  ul.inner{margin:8px 0 0;padding:0 0 0 4px;list-style:none}
+  ul.inner li{position:relative;padding-left:14px;margin-bottom:3px;font-size:14px;color:var(--muted);line-height:1.65}
+  ul.inner li::before{content:"–";position:absolute;left:0;top:0;color:#B0B0B6}
+
+  /* ---------- buttons ---------- */
+  .btnrow{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 0}
+  .btn{display:inline-flex;align-items:center;gap:6px;background:var(--blue);color:#fff;font-size:14.5px;font-weight:600;letter-spacing:-0.01em;padding:10px 17px;border-radius:11px;text-decoration:none;white-space:nowrap}
+  .btn:hover{background:var(--blue-deep);color:#fff;text-decoration:none}
+  .btn.ghost{background:var(--group);color:var(--blue)}
+  .btn.ghost:hover{background:#E9EDF3;color:var(--blue-deep)}
+
+  /* ---------- sources ---------- */
+  ol.src{list-style:none;counter-reset:s;margin:12px 0 0;padding:0;font-size:13.5px;line-height:1.65}
+  ol.src li{counter-increment:s;position:relative;padding:3px 0 3px 30px;color:var(--muted)}
+  ol.src li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:4px;color:#B0B0B6;font-size:11.5px;font-variant-numeric:tabular-nums;font-weight:600}
+  ol.src li a{overflow-wrap:break-word;word-break:keep-all}
+
+  footer{margin-top:60px;padding-top:26px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:1.8}
+  footer .ft-h{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-0.02em;display:block;margin-bottom:4px}
+  footer .fine{margin-top:18px;font-size:12.5px;color:#8E8E93}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:720px){
+    .wrap{padding:0 18px 80px}
+    html{-webkit-text-size-adjust:100%}
+    body{font-size:16px}
+    header.hero{padding:40px 0 0}
+    section{margin-top:44px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat{padding:17px 16px}
+    .stat b{font-size:21px}
+    .tl li{flex-direction:column;gap:2px;padding:13px 16px}
+    .tl .d{flex:none;padding-top:0}
+    .tbl.wide .scroll{overflow-x:visible}
+    .tbl.wide table{min-width:0}
+    .tbl.wide thead{display:none}
+    .tbl.wide tbody tr{display:block;padding:4px 0;border-bottom:1px solid var(--line);}
+    .tbl.wide tbody tr:last-child{border-bottom:0}
+    .tbl.wide td{display:flex;gap:12px;border:0;padding:7px 16px;font-size:14px;white-space:normal}
+    .tbl.wide td::before{content:attr(data-label);flex:0 0 62px;color:var(--muted);font-size:12px;font-weight:600;padding-top:2px;line-height:1.6}
+    .tbl.wide td:not([data-label])::before{content:none;display:none}
+    .tbl.wide td:not(.k){min-width:0;flex:1 1 auto}
+    .tbl.wide td.k{display:block;font-weight:700;font-size:14.5px;padding:10px 16px 4px}
+    .tbl.wide td.k::before{display:none}
+    .tbl.wide td.full{display:block;padding:7px 16px 11px}
+    .tbl.wide td.full::before{display:none}
+    .hint{display:block}
+  }
+  @media(max-width:420px){
+    h1{font-size:27px}
+    .row,a.row-a{padding:15px 15px}
+    .btn{font-size:14px;padding:9px 15px}
+  }
+  @media(max-width:400px){
+    .tl .d{font-size:12px}
+    .tbl.wide td::before{flex:0 0 54px}
+  }
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-in">
+    <span class="nav-dot"></span>
+    <span class="nav-t">롯데관광 크루즈 앰배서더 1기 <span>· 조사 노트</span></span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<header class="hero">
+  <p class="kicker">Research Note · 2026.12.10</p>
+  <h1>롯데관광 크루즈<br>앰배서더 1기</h1>
+  <p class="sub">모집 구조부터 실제 크리에이터 영상까지 — 프로그램 5개월의 설계와 마케팅 장치 정리</p>
+  <p class="meta"><b>주최</b> 롯데관광개발 · <b>운영</b> 영컴크리에이티브 · <b>활동</b> 2026.03–07 · <b>크리에이터</b> 10명</p>
+
+  <div class="stats">
+    <div class="stat"><b>10명</b><span>선발 크리에이터<br>(해단식 보도 기준)</span></div>
+    <div class="stat"><b>5개월</b><span>3월 발대 → 7월 해단<br>7.23 해단식</span></div>
+    <div class="stat"><b>3명</b><span>유튜브에서 실명·영상<br>확인된 참여자</span></div>
+    <div class="stat"><b>13개</b><span>확보한 콘텐츠 링크<br>(롱폼 5 · 숏폼 8)</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="sec-head"><span class="sec-num">01</span><h2>한 줄 요약</h2></div>
+  <p class="lead">이 프로그램은 '체험단'이 아니라 <strong>5개월짜리 상시 콘텐츠 파트너 계약</strong>입니다. 승선권을 지급하고, 사전 콘텐츠로 검색 유입을 미리 깔고, 승선 후 롱폼·릴스로 전환을 만들고, 마지막에 <strong>크리에이터 이름 자체를 할인 코드로</strong> 씁니다.</p>
+  <div class="callout">
+    <span class="k-lab">구조의 핵심 3단</span>
+    ① 사전 콘텐츠(3~4월) — 예약 전 불안 해소용 숏폼을 미리 올려 검색 자산을 쌓음<br>
+    ② 승선(5~6월) — 오션뷰 이상 객실 + 동반 1인 제공<br>
+    ③ 사후 콘텐츠 &amp; 전환 — 롱폼 후기 + 채널별 10만원 코드 + 기획전 딥링크
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">02</span><h2>프로그램 개요</h2></div>
+  <p class="lead">2026년 1월 말 모집해 3월 발대, 7월 23일 해단까지 약 5개월. 공고 문구는 "단순한 체험단이 아닌 … 롯데관광의 콘텐츠 파트너"입니다.</p>
+
+  <div class="quote" style="margin-top:0">
+    "단순한 체험단이 아닌, 진짜 크루즈의 즐거움을 직접 전하며 프리미엄 크루즈 여행의 가치를 나누는 '롯데관광의 콘텐츠 파트너'를 모집합니다!"
+    <span class="src">— 1기 모집 공고</span>
+  </div>
+
+  <ul class="tl">
+    <li><span class="d">2026.01.19 – 01.31</span><span class="t">모집. 롯데관광 인스타그램 프로필 링크 → 구글폼 접수</span></li>
+    <li><span class="d">2026.02.09</span><span class="t">합격자 발표(개별 안내)</span></li>
+    <li><span class="d">2026.03.03</span><span class="t">발대식 — 오프라인 참석 필수 조건</span></li>
+    <li><span class="d">2026.03 – 07</span><span class="t">활동 5개월. 사전 콘텐츠 업로드 → 5~6월 승선 → 탑승 후 콘텐츠</span></li>
+    <li><span class="d">2026.07.23</span><span class="t">해단식(롯데관광개발 서울지점) — 성과 공유·소감·시상</span></li>
+  </ul>
+
+  <div class="tbl wide" style="margin-top:20px">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>항목</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td class="k">프로그램명</td><td>롯데관광 크루즈 SNS 앰버서더 1기</td></tr>
+          <tr><td class="k">주최</td><td>롯데관광(롯데관광개발) · 대표이사 사장 백현</td></tr>
+          <tr><td class="k">운영사무국</td><td>영컴크리에이티브(Youngcom Creative) — info@youngcom-creative.com · 010-5766-4966 · 서울 강남구 논현로151길 16, 202호</td></tr>
+          <tr><td class="k">선박</td><td>코스타 세레나호 (11.4만 톤급, 2025년 리뉴얼, 롯데관광 전세선)</td></tr>
+          <tr><td class="k">모집 인원 표기</td><td>공고에는 "00명" → 결과 10명 선발</td></tr>
+          <tr><td class="k">모집 대상</td><td>만 20세 이상, 개인 인스타그램·유튜브 운영자, 릴스·쇼츠 제작 가능자, 온라인 홍보 활동 수행 가능자, 해외여행 결격사유 없음, 활동 기간 내 크루즈 탑승 가능자, 발대식·수료식 등 오프라인 행사 참석 가능자</td></tr>
+          <tr><td class="k">지원 시 필수</td><td>주력 채널 URL 첨부(한달살러 1기 페이지 기준)</td></tr>
+          <tr><td class="k">우대</td><td>파워블로거/SNS, 사진·영상·디자인 툴, 콘텐츠 기획·제작 경험</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p class="note">출처: 링커리어·씽유 1기 공고, 한달살러 1기 상세, 대학저널 2026-08-12 보도, 영컴크리에이티브 사이트</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">03</span><h2>미션 구조 — 인스타그램팀 / 유튜브팀</h2></div>
+  <p class="lead">공고가 요약본과 상세본 두 가지로 유통되어 표현이 다릅니다. 상세본(롯데관광 인스타그램 원문 취지)이 실제 미션에 가깝습니다.</p>
+
+  <div class="tbl wide">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>팀</th><th>사전 콘텐츠</th><th>탑승 후 콘텐츠</th><th>합계</th></tr></thead>
+        <tbody>
+          <tr><td class="k">인스타그램팀</td><td data-label="사전">릴스 2회 <span class="small">(숏츠 미러링 필수)</span></td><td data-label="탑승 후">릴스 2회 <span class="small">(숏츠 미러링 필수)</span></td><td data-label="합계">4편</td></tr>
+          <tr><td class="k">유튜브팀</td><td data-label="사전">숏츠 2회 <span class="small">(릴스 미러링 필수)</span></td><td data-label="탑승 후">유튜브 롱폼 1회</td><td data-label="합계">3편</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p class="note">요약본(링커리어·씽유)은 "월 1회 사전 콘텐츠 + 탑승 후 인스타팀 숏폼 2회 / 유튜브팀 롱폼 1회"로 적혀 있습니다.</p>
+
+  <h3>읽는 법</h3>
+  <ul class="clean">
+    <li><strong>미러링 필수</strong> = 같은 영상을 인스타 릴스와 유튜브 숏츠에 교차 업로드. 제작비 한 번으로 두 플랫폼 도달을 확보하는 조항입니다.</li>
+    <li><strong>사전 콘텐츠가 절반</strong>이라는 점이 특징입니다. 여행 전에 이미 2편을 올려 두므로, 승선 시점에는 계정에 크루즈 관련 영상이 쌓여 있습니다.</li>
+    <li>2기에서는 같은 취지가 "릴스 1건 + 숏폼·유튜브 미러링 등 <strong>월 2회</strong> 업로드"로 완화·정례화됩니다.</li>
+  </ul>
+
+  <h3>실제 관찰된 업로드 패턴</h3>
+  <ul class="clean">
+    <li>유튜브팀으로 보이는 3명 모두 <strong>사전 콘텐츠(숏폼) → 승선 → 롱폼</strong> 순서를 지켰습니다.
+      <ul class="inner">
+        <li>뚜벅뚜벅 서부남: 사전 숏폼(4월·5월) → 롱폼(7/19)</li>
+        <li>무챠쵸스: 롱폼 2편(5/30, 6/6)</li>
+        <li>손자투어: 사전 숏폼(4월·5월) → 롱폼(6월) → 숏폼 시리즈(7월) → 후속(12월)</li>
+      </ul>
+    </li>
+    <li>사전 콘텐츠는 대체로 <strong>예약 전 불안 해소형</strong>(준비물·객실 선택·가격)이고, 승선 후에는 <strong>경험 전체를 훑는 롱폼</strong>입니다.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">04</span><h2>혜택</h2></div>
+  <div class="group">
+    <div class="row">
+      <span class="lab">기본 지원 · 전원</span>
+      <h4>오션뷰 이상 객실 + 동반 1인</h4>
+      <p>출국세·항만세·선내 팁 지원. 인터넷 비용과 개별 기항지 관광은 불포함.</p>
+    </div>
+    <div class="row">
+      <span class="lab">월간 우수자</span>
+      <h4>선상 캐시 지급</h4>
+      <p>매달 활동 평가로 선내 사용 가능한 캐시를 지급. 활동을 계속 끌어올리는 장치.</p>
+    </div>
+    <div class="row">
+      <span class="lab">최종 우수자 1~3인</span>
+      <h4>9월 승선권 2인</h4>
+      <p>9월 출항 크루즈 탑승권(2인). 재고를 현물로 주면서 후속 콘텐츠를 한 번 더 만든다.</p>
+    </div>
+    <div class="row">
+      <span class="lab">수료 후</span>
+      <h4>수료증 · 프로모션 초청 · OB 네트워킹</h4>
+      <p>수료증 발급, 추후 브랜드 프로모션 초청, 활동 수료 후 OB 네트워킹 관리.</p>
+    </div>
+  </div>
+  <p class="note">5개월 활동 + 2인 승선 + 세금·팁 + 9월 승선권(2인)은 인당 수백만 원대 현물입니다. 2019년 '크루미' 서포터즈 참가자 후기에 "인당 300만 원 상당 승선권"이라는 표현이 나오는 것과 같은 급의 인센티브 구조입니다.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">05</span><h2>1기 결과 — 해단식</h2></div>
+  <p class="lead">2026년 7월 23일 롯데관광개발 서울지점. 활동 성과 공유, 참가자 소감, 시상식 순으로 진행됐습니다.</p>
+  <div class="quote">
+    "앰버서더들이 직접 경험하고 제작한 콘텐츠를 통해 크루즈 여행을 보다 생생하고 친근하게 소개할 수 있었다. … 앞으로도 소비자들이 크루즈 여행의 다양한 매력을 경험할 수 있는 프로그램과 콘텐츠를 지속적으로 선보이겠다."
+    <span class="src">— 백현 롯데관광개발 대표이사 사장</span>
+  </div>
+  <ul class="clean">
+    <li>최우수·우수 활동자에게 <strong>9월 출항 크루즈 탑승권</strong>, 참가자 전원에게 <strong>수료증</strong>.</li>
+    <li>콘텐츠 소재는 선내 시설·프로그램, 기항지 관광, 식음료, 엔터테인먼트까지 포함.</li>
+    <li>채널은 인스타그램·블로그·유튜브 등 복수 채널.</li>
+    <li><strong>최우수 1명은 실명 확인</strong> — 손자투어(류상우). 2026-12-03 영상에서 "롯데관광 최우수 앰배서더로 선정된 덕분에 승선권을 또 받았는데"라고 직접 밝힘. 우수 수상자 1~2명은 미확인.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">06</span><h2>확인된 참여 크리에이터</h2></div>
+  <p class="lead">10명 중 3명. 세 채널 모두 영상 설명란에 앰버서더 고지문이 있습니다.</p>
+  <div class="group">
+    <div class="row">
+      <span class="lab">유튜브팀</span>
+      <h4>뚜벅뚜벅 서부남</h4>
+      <p class="sub2">YouTube @서부남 · 구독 3.98만</p>
+      <p>부산·국내외 여행, 호텔·뷔페 가성비 팩트체크. "200만원 국내출발 크루즈" 앵글로 롱폼 1편.</p>
+    </div>
+    <div class="row">
+      <span class="lab">유튜브팀</span>
+      <h4>무챠쵸스 Muchachos</h4>
+      <p class="sub2">YouTube @무챠쵸스 · 구독 3.24만 · IG @muchacha_hyelim</p>
+      <p>부산 기반 부부 여행 채널. 한중일 5박 6일과 부산 출발 올인클루시브 앵글로 롱폼 2편.</p>
+    </div>
+    <div class="row">
+      <span class="lab">최우수 앰버서더</span>
+      <h4>손자투어 Grandson tour</h4>
+      <p class="sub2">YouTube @grandsontour · 구독 4.2만 · 운영자 류상우</p>
+      <p>조부모 동반 효도여행 채널. 거동 불편 어르신 승선기 롱폼 + 숏폼 시리즈 + 12월 후속편.</p>
+    </div>
+  </div>
+  <p class="note">나머지 7명(인스타그램팀 중심)은 미확인입니다. 인스타그램은 비로그인 접근이 차단(HTTP 403·로그인 월)되어 해시태그·게시물 단위로 참여자를 특정할 수 없었고, 릴스는 검색 엔진에도 색인되지 않습니다.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">07</span><h2>확인된 콘텐츠 — 롱폼</h2></div>
+  <p class="lead">조회수는 2026-12-10 확인값입니다. 행을 누르면 유튜브로 바로 열립니다.</p>
+  <div class="group">
+
+    <a class="row-a" href="https://www.youtube.com/watch?v=4UyHw3Ds29c" target="_blank" rel="noopener">
+      <span class="txt">
+        <span class="who">뚜벅뚜벅 서부남</span>
+        <span class="ti">200만원 국내출발 크루즈 솔직 후기 대만·일본 코스타 세레나 가성비 팩트체크</span>
+        <span class="mt">2026-07-19 · 12:21 · 조회 1.2만 · 챕터 11개(룸·뷔페·정찬·기항지·수영장·사우나·공연)</span>
+      </span>
+      <span class="chev">›</span>
+    </a>
+
+    <a class="row-a" href="https://www.youtube.com/watch?v=c--V8Rqysb0" target="_blank" rel="noopener">
+      <span class="txt">
+        <span class="who">무챠쵸스 Muchachos</span>
+        <span class="ti">가성비 넘치는 5박 6일 한중일크루즈! 매진 되기 전에 얼른 타세요!</span>
+        <span class="mt">2026-05-30 · 28:50 · 조회 1.6만 · 가성비 + 매진 임박 희소성 소구</span>
+      </span>
+      <span class="chev">›</span>
+    </a>
+
+    <a class="row-a" href="https://www.youtube.com/watch?v=1Xv-E2dNNP0" target="_blank" rel="noopener">
+      <span class="txt">
+        <span class="who">무챠쵸스 Muchachos</span>
+        <span class="ti">부산분들 주목! 먹여주고 재워주고 여행까지 시켜주는 초호화 크루즈 탑승기</span>
+        <span class="mt">2026-06-06 · 26:27 · 조회 9.1천 · 부산 출발·올인클루시브 앵글</span>
+      </span>
+      <span class="chev">›</span>
+    </a>
+
+    <a class="row-a" href="https://www.youtube.com/watch?v=DnFiS-G1Aqc" target="_blank" rel="noopener">
+      <span class="txt">
+        <span class="who">손자투어 Grandson tour</span>
+        <span class="ti">거동이 불편한 할아버지와 크루즈에서 생긴 일</span>
+        <span class="mt">2026-06경 · 11:07 · 조회 873 · 효도여행·접근성 앵글</span>
+      </span>
+      <span class="chev">›</span>
+    </a>
+
+    <a class="row-a" href="https://www.youtube.com/watch?v=mUep-uLW3P4" target="_blank" rel="noopener">
+      <span class="txt">
+        <span class="who">손자투어 Grandson tour</span>
+        <span class="ti">30년 만에 찾아드린 부모님의 청춘</span>
+        <span class="mt">2026-12-03 · 3:54 · 조회 494 · 최우수 승선권(2인)으로 부모님 환갑 여행 후속편</span>
+      </span>
+      <span class="chev">›</span>
+    </a>
+
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">08</span><h2>확인된 콘텐츠 — 숏폼</h2></div>
+  <div class="tbl wide">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>크리에이터</th><th>제목</th><th>시기</th><th>조회</th><th>링크</th></tr></thead>
+        <tbody>
+          <tr><td class="k">손자투어</td><td data-label="제목">죽기전 마지막 꿈 크루즈여행 2편</td><td data-label="시기">2026-07경</td><td data-label="조회">2.6천</td><td data-label="링크"><a href="https://www.youtube.com/shorts/EuIbzBUF8C0" target="_blank" rel="noopener">보기</a></td></tr>
+          <tr><td class="k">손자투어</td><td data-label="제목">죽기전 마지막 꿈 크루즈여행 3편</td><td data-label="시기">2026-07경</td><td data-label="조회">4.3천</td><td data-label="링크"><a href="https://www.youtube.com/shorts/4rNG5pNsN7A" target="_blank" rel="noopener">보기</a></td></tr>
+          <tr><td class="k">손자투어</td><td data-label="제목">죽기전 마지막 꿈 크루즈여행 4편</td><td data-label="시기">2026-07경</td><td data-label="조회">4.9천</td><td data-label="링크"><a href="https://www.youtube.com/shorts/Cn-WZY8EFts" target="_blank" rel="noopener">보기</a></td></tr>
+          <tr><td class="k">손자투어</td><td data-label="제목">죽기전 마지막 꿈 크루즈여행 5편</td><td data-label="시기">2026-07경</td><td data-label="조회">2천</td><td data-label="링크"><a href="https://www.youtube.com/shorts/Mtl4RbZSYGE" target="_blank" rel="noopener">보기</a></td></tr>
+          <tr><td class="k">손자투어</td><td data-label="제목">죽기전 마지막 꿈 크루즈여행 6편</td><td data-label="시기">2026-07경</td><td data-label="조회">975</td><td data-label="링크"><a href="https://www.youtube.com/shorts/B2l7I7ToZvY" target="_blank" rel="noopener">보기</a></td></tr>
+          <tr><td class="k">손자투어</td><td data-label="제목">왜 사람들은 크루즈를 꿈꿀까</td><td data-label="시기">2026-07경</td><td data-label="조회">956</td><td data-label="링크"><a href="https://www.youtube.com/shorts/uPZzFNtvjL0" target="_blank" rel="noopener">보기</a></td></tr>
+          <tr><td class="k">뚜벅뚜벅 서부남</td><td data-label="제목">드디어 한국 출항! 63빌딩보다 큰 국내 최대 크루즈 3 · 할인 코드 공유(북해도·일본·대만·중국)</td><td data-label="시기">2026-04경</td><td data-label="조회">6천</td><td data-label="링크"><a href="https://www.youtube.com/shorts/f5W40zXN23w" target="_blank" rel="noopener">보기</a></td></tr>
+          <tr><td class="k">뚜벅뚜벅 서부남</td><td data-label="제목">크루즈 타고 이거 몰라서 망했어요 · 크루즈 다이소 필수 아이템</td><td data-label="시기">2026-05경</td><td data-label="조회">2.2만</td><td data-label="링크"><a href="https://www.youtube.com/shorts/eipUCbXsUiQ" target="_blank" rel="noopener">보기</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p class="note">손자투어 '죽기전 마지막 꿈 크루즈여행'은 1편이 확인되지 않아 2~6편만 링크했습니다. 사전 콘텐츠로 보이는 "꿈의 크루즈 여행을 보내드립니다"(약 2.4천 회)와 "꿈의 크루즈 여행 2편"(약 3.2만 회)은 영상 ID 미확보로 링크를 넣지 않았습니다(채널 Shorts 탭에서 확인 가능).</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">09</span><h2>공식·보도 자료</h2></div>
+  <p class="lead">원문 확인용 링크입니다. 공고는 플랫폼마다 문구가 조금씩 다르므로 원문끼리 대조해서 보세요.</p>
+  <div class="group">
+    <a class="row-a" href="https://linkareer.com/activity/297041" target="_blank" rel="noopener">
+      <span class="txt"><span class="who">모집 공고 · 링커리어</span><span class="ti">롯데관광 크루즈 SNS 앰버서더 1기 모집</span></span>
+      <span class="chev">›</span>
+    </a>
+    <a class="row-a" href="https://thinkyou.co.kr/contest/60696/" target="_blank" rel="noopener">
+      <span class="txt"><span class="who">모집 공고 · 씽유</span><span class="ti">동일 공고 (씽유 버전)</span></span>
+      <span class="chev">›</span>
+    </a>
+    <a class="row-a" href="https://www.monthler.kr/programs/4010" target="_blank" rel="noopener">
+      <span class="txt"><span class="who">모집 상세 · 한달살러</span><span class="ti">1기 미션 세부 (롯데관광 인스타그램 원문 취지)</span></span>
+      <span class="chev">›</span>
+    </a>
+    <a class="row-a" href="https://www.instagram.com/p/DTuQ1eCkmA_/" target="_blank" rel="noopener">
+      <span class="txt"><span class="who">인스타그램</span><span class="ti">모집 게시물 (공고 원본 링크)</span></span>
+      <span class="chev">›</span>
+    </a>
+    <a class="row-a" href="https://dhnews.co.kr/news/view/1065590786423321" target="_blank" rel="noopener">
+      <span class="txt"><span class="who">보도 · 대학저널 2026-08-12</span><span class="ti">「롯데관광 크루즈 앰배서더 1기 해단식 성료」</span></span>
+      <span class="chev">›</span>
+    </a>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">10</span><h2>마케팅 장치</h2></div>
+  <p class="lead">두 유튜브 채널의 설명란은 문구까지 거의 동일합니다. 운영사가 템플릿을 지급한 구조로 보입니다.</p>
+
+  <h3>① 크리에이터 이름이 곧 할인 코드</h3>
+  <div class="tbl wide">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>크리에이터</th><th>코드 입력 방식</th><th>전용 단축링크</th></tr></thead>
+        <tbody>
+          <tr><td class="k">뚜벅뚜벅 서부남</td><td data-label="입력">예약 시 고객요청사항에 '뚜벅뚜벅 서부남' 입력 → 담당자 확인 후 10만원 할인 안내(전화/문자)</td><td data-label="링크">bit.ly/49o1eP9</td></tr>
+          <tr><td class="k">무챠쵸스</td><td data-label="입력">예약 시 고객요청사항 란에 '무챠쵸스' 입력</td><td data-label="링크">bit.ly/49gY2oA</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <ul class="clean" style="margin-top:14px">
+    <li><strong>코드가 아니라 이름</strong>입니다. 예약 폼의 '요청사항' 필드에 크리에이터명을 적게 하므로 쿠폰 발급·관리 시스템 없이도 채널별 성과를 집계할 수 있습니다.</li>
+    <li><strong>즉시 차감이 아니라 사후 적용</strong>입니다. "결제 시 자동 차감이 아닌, 담당자가 추후 직접 적용" — 이 과정에서 상담 전화가 한 번 발생하고, 그 통화가 업셀·추가 판매 접점이 됩니다.</li>
+    <li><strong>채널별 단축링크를 따로 발급</strong>해 클릭·유입을 채널 단위로 분리 측정합니다.</li>
+  </ul>
+
+  <h3>② 기획전 딥링크로 트래픽 회수</h3>
+  <p>콘텐츠가 다룬 노선(오키나와·대만)과 실제 판매 상품(상해·후쿠오카)이 달라도, 링크는 재고가 있는 기획전으로 연결합니다. 뚜벅뚜벅 설명란에 붙은 3종은 모두 모바일 상품 상세 딥링크(<code>m.lottetour.com/evtDetail?evtCd=…</code>)입니다.</p>
+  <div class="tbl wide">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>기획전</th><th>구성</th><th>상품 코드 · 링크</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="k">상해 체험 크루즈 4일</td>
+            <td data-label="구성">상해 관광 + 호텔 1박 + 대한항공 귀국편 + 무제한 음료패키지(20만원 상당) + 신승태 특별 선상공연 + 리뉴얼 코스타 세레나</td>
+            <td data-label="링크"><span class="small">D99H260907KE000</span><br><a href="http://m.lottetour.com/evtDetail?evtCd=D99H260907KE000" target="_blank" rel="noopener">상품 보기</a></td>
+          </tr>
+          <tr>
+            <td class="k">상해+후쿠오카 크루즈 5일</td>
+            <td data-label="구성">상해 관광 + 호텔 1박 + 대한항공 출발편 + 무제한 음료패키지 + 리뉴얼 코스타 세레나</td>
+            <td data-label="링크"><span class="small">D99H260908KE000</span><br><a href="http://m.lottetour.com/evtDetail?evtCd=D99H260908KE000" target="_blank" rel="noopener">상품 보기</a></td>
+          </tr>
+          <tr>
+            <td class="k">상해+후쿠오카 크루즈 4일</td>
+            <td data-label="구성">상해 관광 + 대한항공 출발편 + 무제한 음료패키지 + 크루즈 전문 인솔자 동행</td>
+            <td data-label="링크"><span class="small">D99H260909KE000</span><br><a href="http://m.lottetour.com/evtDetail?evtCd=D99H260909KE000" target="_blank" rel="noopener">상품 보기</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h3>③ 고지문과 해시태그까지 표준화</h3>
+  <div class="callout">
+    ✓ 롯데관광 크루즈 앰버서더로서 여행 지원을 받아 제작되었습니다<br>
+    #크루즈여행 #크루즈 #부산 #롯데관광 #이벤트 <span class="small">(+ 크리에이터에 따라 #할인, #효도여행)</span>
+  </div>
+  <p style="margin-top:14px">같은 키워드·같은 고지·같은 링크 체계를 공유하면서도, 제목과 앵글은 크리에이터별로 완전히 다릅니다. 검색에서는 '한 브랜드의 캠페인'이 아니라 서로 다른 크리에이터의 독립 후기처럼 보입니다.</p>
+
+  <h3>④ 타깃을 나눠 배정</h3>
+  <div class="tbl wide">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>크리에이터</th><th>제목 프레임</th><th>소구 대상</th></tr></thead>
+        <tbody>
+          <tr><td class="k">뚜벅뚜벅 서부남</td><td data-label="프레임">"200만원 국내출발 … 가성비 팩트체크"</td><td data-label="타깃">가격 대비 값을 따지는 실속형 3040</td></tr>
+          <tr><td class="k">무챠쵸스</td><td data-label="프레임">"먹여주고 재워주고 여행까지", "매진 전에"</td><td data-label="타깃">부산·영남권, 결정을 미루는 예비 수요</td></tr>
+          <tr><td class="k">손자투어</td><td data-label="프레임">"거동이 불편한 할아버지와", "죽기전 마지막 꿈"</td><td data-label="타깃">효도여행 수요(자녀가 결제하는 4060)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p style="margin-top:14px">세 앵글이 겹치지 않습니다. 10명을 뽑을 때 타깃을 분산시킨 흔적이고, 공통적으로는 '크루즈를 한 번도 안 타본 사람의 두려움'(가격·체력·언어·뭘 먹나)을 정면으로 다룹니다.</p>
+
+  <h3>⑤ 우리 상품에 옮길 수 있는 것</h3>
+  <ul class="clean">
+    <li><strong>이름 기반 코드</strong> — 예약 요청사항 필드에 크리에이터명을 받고 사후 할인. 쿠폰 시스템 없이 채널별 성과 집계 + 상담 접점 확보.</li>
+    <li><strong>사전 콘텐츠를 시즌 2~3개월 전에</strong> — 성수기 승선 전에 검색 자산을 미리 쌓는 방식.</li>
+    <li><strong>크로스포스팅 의무화</strong> — 릴스↔숏츠 미러링을 미션에 명문화해 한 제작비로 두 플랫폼 도달.</li>
+    <li><strong>앵글 분산 배정</strong> — 같은 배라도 가성비 / 올인클루시브 / 효도로 나누면 콘텐츠 중복이 줄어듭니다.</li>
+    <li><strong>우수자 보상은 현금보다 승선권</strong> — 9월 승선권(2인)이 12월 후속 영상 한 편을 더 만들었습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">11</span><h2>2기와 달라진 점</h2></div>
+  <div class="tbl wide">
+    <div class="scroll">
+      <table>
+        <thead><tr><th>항목</th><th>1기 (2026)</th><th>2기 (2026–2027)</th></tr></thead>
+        <tbody>
+          <tr><td class="k">모집</td><td data-label="1기">2026.01.19–01.31</td><td data-label="2기">2026.11.17–12.06 (플랫폼별 11.25–12.06 표기)</td></tr>
+          <tr><td class="k">발대식</td><td data-label="1기">2026.03.03</td><td data-label="2기">2026.12.22(화) 16:00 · 롯데관광 서울지점 5층 대회의실</td></tr>
+          <tr><td class="k">활동 기간</td><td data-label="1기">2026.03–07 (약 5개월)</td><td data-label="2기">2026.12–2027.09 (약 10개월)</td></tr>
+          <tr><td class="k">인원</td><td data-label="1기">10명</td><td data-label="2기">10명 (10팀·팀당 1~2명으로 안내된 플랫폼도 있음)</td></tr>
+          <tr><td class="k">크루즈 탑승</td><td data-label="1기">2026년 5~6월</td><td data-label="2기">2027.06.14(월)</td></tr>
+          <tr><td class="k">미션</td><td data-label="1기">사전 콘텐츠 2회 + 탑승 후(인스타 릴스 2 / 유튜브 롱폼 1)</td><td data-label="2기">월 1개 영상 + 릴스 1건·숏폼 미러링 등 월 2회. 유튜브팀은 탑승 후 릴스를 롱폼으로 대체</td></tr>
+          <tr><td class="k">검수</td><td data-label="1기">—</td><td data-label="2기">"업로드 전 콘텐츠 검수" 명문화, 매월 주제·미션 내부 안내</td></tr>
+          <tr><td class="k">혜택</td><td class="full" colspan="2">동일 구조 — 오션뷰 이상 + 동반 1인 + 세금·팁 / 월간 선상 캐시 / 최종 1~3인 2인 승선권</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p style="margin-top:16px">핵심 변화는 <strong>기간 2배</strong>입니다. 승선일을 2027년 6월로 고정해 두고 그 전 6개월을 사전 콘텐츠 기간으로 씁니다. '여행 후기 캠페인'에서 '1년짜리 상시 채널'로 옮겨가는 중입니다. 여기에 1기에는 없던 <strong>사전 검수 조항</strong>이 붙었습니다.</p>
+  <div class="btnrow">
+    <a class="btn ghost" href="https://linkareer.com/activity/367092" target="_blank" rel="noopener">2기 공고 · 링커리어</a>
+    <a class="btn ghost" href="https://thinkyou.co.kr/contest/68332/" target="_blank" rel="noopener">2기 공고 · 씽유</a>
+    <a class="btn ghost" href="https://www.monthler.kr/programs/379829199671660544" target="_blank" rel="noopener">2기 · 한달살러</a>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">12</span><h2>참고 — 2019년 '크루미' 서포터즈</h2></div>
+  <p class="lead">같은 회사의 별개 프로그램입니다. 2026년 앰버서더와 혼동하기 쉬워 따로 적습니다.</p>
+  <ul class="clean">
+    <li>명칭: 롯데관광 크루즈 서포터즈 1기, 애칭 '크루미'. 모집 2019.07.16–09.03, SNS·영상·유튜브 3개 부문, <strong>20팀</strong> 선발.</li>
+    <li>발대식 2019.09.18 롯데관광 광화문 본사. 약 3개월 활동, 10월 코스타 세레나호 1·2항차에 각 10팀 승선.</li>
+    <li>영상 공모전 성격(대상 상금 200만 원). 참가자 후기 기준 "인당 300만 원 상당 승선권".</li>
+    <li><strong>차이</strong>: 2019년은 팀 단위·단기·공모전형, 2026년은 개인 크리에이터 10명·5개월·채널별 미션 수행형. 명칭도 '서포터즈'→'앰배서더'로 바뀌었습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">13</span><h2>미확인 사항</h2></div>
+  <div class="callout">
+    <ul class="clean">
+      <li>참여자 10명 중 <strong>3명만</strong> 실명 확인. 인스타그램팀은 비로그인 접근 차단(HTTP 403·로그인 월)으로 특정 불가.</li>
+      <li>우수 활동자 1~2명 명단 미공개(최우수는 손자투어로 확인).</li>
+      <li>일부 업로드일은 유튜브 "6개월 전" 표기 기준 월 단위 추정.</li>
+      <li>조회수는 2026-12-10 확인값. 9~10월 집계와 다릅니다(예: 무챠쵸스 5/30 영상 15,682회 → 현재 1.6만).</li>
+      <li>각 크리에이터의 승선 항차는 미확인. 2026년 5월 1항차(속초 5/12→부산 5/17)·2항차(부산 5/17→5/22)가 있었던 것만 확인.</li>
+      <li>2기 세부 수치가 플랫폼마다 다릅니다(마감 12/6 vs 12/7, 10명 vs 10팀). 롯데관광 인스타그램 원문 기준이 안전합니다.</li>
+      <li>손자투어 '죽기전 마지막 꿈 크루즈여행' 1편과 사전 콘텐츠 숏폼 2건은 채널에는 있으나 영상 ID를 확보하지 못했습니다.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <span class="ft-h">자료 출처</span>
+  <ol class="src">
+    <li>링커리어 — <a href="https://linkareer.com/activity/297041" target="_blank" rel="noopener">롯데관광 크루즈 SNS 앰버서더 1기 모집</a></li>
+    <li>씽유 — <a href="https://thinkyou.co.kr/contest/60696/" target="_blank" rel="noopener">동일 공고</a></li>
+    <li>한달살러 — <a href="https://www.monthler.kr/programs/4010" target="_blank" rel="noopener">롯데관광 크루즈 크리에이터 1기(미션 세부)</a></li>
+    <li>링커리어 — <a href="https://linkareer.com/activity/367092" target="_blank" rel="noopener">롯데관광 크루즈 앰버서더 2기 모집</a></li>
+    <li>씽유 — <a href="https://thinkyou.co.kr/contest/68332/" target="_blank" rel="noopener">2기 모집</a></li>
+    <li>한달살러 — <a href="https://www.monthler.kr/programs/379829199671660544" target="_blank" rel="noopener">2기 모집</a></li>
+    <li>대학저널 — <a href="https://dhnews.co.kr/news/view/1065590786423321" target="_blank" rel="noopener">「롯데관광 크루즈 앰배서더 1기 해단식 성료」(2026-08-12)</a></li>
+    <li>영컴크리에이티브 — <a href="https://youngcom-creative.com/" target="_blank" rel="noopener">공식 사이트</a></li>
+    <li>롯데관광 크루즈 — <a href="https://lottecruise.com/point" target="_blank" rel="noopener">2026 전세선·장점 안내</a></li>
+    <li>유튜브 — <a href="https://www.youtube.com/watch?v=4UyHw3Ds29c" target="_blank" rel="noopener">뚜벅뚜벅 서부남 · 200만원 국내출발 크루즈 솔직 후기</a></li>
+    <li>유튜브 — <a href="https://www.youtube.com/watch?v=c--V8Rqysb0" target="_blank" rel="noopener">무챠쵸스 · 가성비 5박 6일 한중일크루즈</a></li>
+    <li>유튜브 — <a href="https://www.youtube.com/watch?v=1Xv-E2dNNP0" target="_blank" rel="noopener">무챠쵸스 · 부산분들 주목 초호화 크루즈 탑승기</a></li>
+    <li>유튜브 — <a href="https://www.youtube.com/watch?v=DnFiS-G1Aqc" target="_blank" rel="noopener">손자투어 · 거동이 불편한 할아버지와 크루즈에서 생긴 일</a></li>
+    <li>유튜브 — <a href="https://www.youtube.com/watch?v=mUep-uLW3P4" target="_blank" rel="noopener">손자투어 · 30년 만에 찾아드린 부모님의 청춘</a></li>
+    <li>매일경제 — <a href="https://www.mk.co.kr/news/culture/8987509" target="_blank" rel="noopener">2019 롯데관광 크루즈 서포터즈 발대식(20팀)</a></li>
+    <li>베리타스알파 — <a href="https://www.veritas-a.com/news/articleView.html?idxno=308178" target="_blank" rel="noopener">2019 서포터즈 챌린지 영상 콘텐츠 대상</a></li>
+    <li>뉴스1 — <a href="https://www.news1.kr/industry/hotel-tourism/5675764" target="_blank" rel="noopener">손자투어(류상우) 인터뷰(2025-02-02)</a></li>
+  </ol>
+  <p class="fine">조사·정리 2026년 12월 10일. 조회수와 구독자는 확인 시점 기준이며 이후 변동됩니다. 검색·페이지에서 직접 확인한 것만 사실로 적고, 확인되지 않은 것은 '미확인'으로 남겼습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
